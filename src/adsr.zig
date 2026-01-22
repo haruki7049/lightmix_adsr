@@ -18,5 +18,9 @@ pub fn inner(comptime T: type) type {
 
         /// Original Wave
         original: lightmix.Wave(T),
+
+        //pub fn gen(self: Self) lightmix.Wave(T) {
+        //    _ = self;
+        //}
     };
 }
