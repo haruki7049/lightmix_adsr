@@ -1,1 +1,1 @@
-pub const ADSR = @import("./adsr.zig");
+pub const ADSR = @import("./adsr.zig").inner;
